@@ -31,9 +31,9 @@ CineClub is a simple movie management website developed using PHP. The project d
 
 > Start Apache in XAMPP before accessing these links.
 
-- [Homepage – CineClub](http://localhost/INS3064-AHCMN-Topic07/tuan01_DuongBaoAn/index.php)
-- [READ – View Movie List](http://localhost/INS3064-AHCMN-Topic07/tuan01_DuongBaoAn/read.php)
-- [CREATE – Add New Movie](http://localhost/INS3064-AHCMN-Topic07/tuan01_DuongBaoAn/create.php)
+- [Homepage – CineClub](http://localhost/INS3064-AHCMN-Topic07/tuan-01/index.php)
+- [READ – View Movie List](http://localhost/INS3064-AHCMN-Topic07/tuan-01/read.php)
+- [CREATE – Add New Movie](http://localhost/INS3064-AHCMN-Topic07/tuan-01/create.php)
 
 ## 6. How to Run
 
@@ -44,7 +44,7 @@ CineClub is a simple movie management website developed using PHP. The project d
 
 ## 7. OBS Demonstration Video
 
-https://drive.google.com/file/d/1Ein_tCyW7is9zukYcvZZT7QsT5-k8Mh8/view?usp=drive_link
+[Watch Week 1 Demonstration Video](https://drive.google.com/file/d/1Ein_tCyW7is9zukYcvZZT7QsT5-k8Mh8/view?usp=drive_link)
 
 ## 8. Repository
 
